@@ -1,0 +1,20 @@
+# Core Framework
+chainlit==1.0.0
+
+# LLM Integration
+groq==0.9.0
+
+# Vector Database & Embeddings
+chromadb==0.4.22
+sentence-transformers==2.3.1
+
+# Web Search (optional - will use mock data if not available)
+tavily-python==0.3.0
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.0
+
+# Additional
+requests==2.31.0
+aiohttp==3.9.0
